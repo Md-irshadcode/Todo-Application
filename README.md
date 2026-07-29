@@ -5,7 +5,7 @@ A simple todo list app built with HTML, CSS, and JavaScript.
 ![screenshot](./Screenshot%202026-07-29%20070612.png)
 
 ## Live Demo
-[View live](https://yourusername.github.io/todo-app)
+[View live](https://md-irshadcode.github.io/Todo-Application/)
 
 ## Features
 - Add, complete, and delete todos
